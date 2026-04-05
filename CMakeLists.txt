@@ -57,7 +57,7 @@ include(drivers/encoder/encoder)
 include(drivers/button/button)
 include(drivers/motor/motor)
 #include(drivers/analog/analog)
-#include(drivers/as5600/as5600)#
+#include(drivers/as5600/as5600)
 #include (drivers/tca9548a/tca9548a)
 
 # Modify the below lines to enable/disable output over UART/USB
